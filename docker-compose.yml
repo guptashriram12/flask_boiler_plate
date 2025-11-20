@@ -1,0 +1,14 @@
+---
+version: '3.8'
+services:
+  Rag_application:
+    image: sql-chat
+    env_file:
+      - .env
+    ports:
+      - "9006:9006"
+    volumes:
+      - .:/app
+    build:
+      context: .
+      dockerfile: ./Dockerfile

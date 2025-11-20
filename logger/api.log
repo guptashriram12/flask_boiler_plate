@@ -1,0 +1,624 @@
+2025-10-12 19:15:54,213 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 854, in dispatch_request
+    self.raise_routing_exception(req)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 463, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+
+2025-10-12 19:15:54,365 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 854, in dispatch_request
+    self.raise_routing_exception(req)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 463, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+
+2025-10-12 21:47:12,082 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 854, in dispatch_request
+    self.raise_routing_exception(req)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 463, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+
+2025-10-12 21:47:12,133 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 854, in dispatch_request
+    self.raise_routing_exception(req)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 463, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+
+2025-10-12 21:48:09,893 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 295, in error_router
+    return self.handle_error(e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 310, in handle_error
+    _handle_flask_propagate_exceptions_config(current_app, e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 489, in wrapper
+    resp = resource(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/views.py", line 110, in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 604, in dispatch_request
+    resp = meth(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flasgger/utils.py", line 305, in wrapper
+    return function(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 43, in post
+    check_user_exist(email=email, username=username)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 27, in check_user_exist
+    user_exists = Users.query.filter_by(username=username).first()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/sqlalchemy/orm/query.py", line 2759, in first
+    return self.limit(1)._iter().first()  # type: ignore
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/sqlalchemy/orm/query.py", line 2857, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/sqlalchemy/orm/session.py", line 2351, in execute
+    return self._execute_internal(
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/sqlalchemy/orm/session.py", line 2237, in _execute_internal
+    bind = self.get_bind(**bind_arguments)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_sqlalchemy/session.py", line 53, in get_bind
+    engines = self._db.engines
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_sqlalchemy/extension.py", line 690, in engines
+    raise RuntimeError(
+
+2025-10-12 21:49:36,456 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 295, in error_router
+    return self.handle_error(e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 310, in handle_error
+    _handle_flask_propagate_exceptions_config(current_app, e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 489, in wrapper
+    resp = resource(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/views.py", line 110, in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 604, in dispatch_request
+    resp = meth(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flasgger/utils.py", line 305, in wrapper
+    return function(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 47, in post
+    insert_into_database(email=email, username=username, password=password)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 18, in insert_into_database
+    password = jwt.encode({"password": password}, SECRET_KEY, algorithm="HS256")
+
+2025-10-12 21:50:13,419 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 295, in error_router
+    return self.handle_error(e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 310, in handle_error
+    _handle_flask_propagate_exceptions_config(current_app, e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 489, in wrapper
+    resp = resource(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/views.py", line 110, in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 604, in dispatch_request
+    resp = meth(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flasgger/utils.py", line 305, in wrapper
+    return function(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 47, in post
+    insert_into_database(email=email, username=username, password=password)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 18, in insert_into_database
+    password = jwt.encode({"password": password}, SECRET_KEY, algorithm="HS256")
+
+2025-10-12 23:20:48,032 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 295, in error_router
+    return self.handle_error(e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 310, in handle_error
+    _handle_flask_propagate_exceptions_config(current_app, e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 489, in wrapper
+    resp = resource(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/views.py", line 110, in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 604, in dispatch_request
+    resp = meth(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flasgger/utils.py", line 305, in wrapper
+    return function(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 47, in post
+    insert_into_database(email=email, username=username, password=password)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 18, in insert_into_database
+    password = jwt.encode({"password": password}, SECRET_KEY, algorithm="HS256")
+
+2025-10-12 23:22:36,020 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 295, in error_router
+    return self.handle_error(e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 310, in handle_error
+    _handle_flask_propagate_exceptions_config(current_app, e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 489, in wrapper
+    resp = resource(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/views.py", line 110, in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 604, in dispatch_request
+    resp = meth(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flasgger/utils.py", line 305, in wrapper
+    return function(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 47, in post
+    insert_into_database(email=email, username=username, password=password)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 18, in insert_into_database
+    password = jwt.encode({"password": password}, SECRET_KEY, algorithm="HS256")
+
+2025-10-13 00:44:05,158 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 295, in error_router
+    return self.handle_error(e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 310, in handle_error
+    _handle_flask_propagate_exceptions_config(current_app, e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 489, in wrapper
+    resp = resource(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/views.py", line 110, in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 604, in dispatch_request
+    resp = meth(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flasgger/utils.py", line 305, in wrapper
+    return function(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 47, in post
+    gjgjg
+
+2025-10-13 00:44:21,686 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 295, in error_router
+    return self.handle_error(e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 310, in handle_error
+    _handle_flask_propagate_exceptions_config(current_app, e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 489, in wrapper
+    resp = resource(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/views.py", line 110, in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 604, in dispatch_request
+    resp = meth(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flasgger/utils.py", line 305, in wrapper
+    return function(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 47, in post
+    check_user_exist(email=email, username=username)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 32, in check_user_exist
+    raise ValueError(105)
+
+2025-10-13 00:47:47,673 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 295, in error_router
+    return self.handle_error(e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 310, in handle_error
+    _handle_flask_propagate_exceptions_config(current_app, e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 489, in wrapper
+    resp = resource(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/views.py", line 110, in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 604, in dispatch_request
+    resp = meth(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flasgger/utils.py", line 305, in wrapper
+    return function(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 47, in post
+    check_user_exist(email=email, username=username)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 32, in check_user_exist
+    raise ValueError(105)
+
+2025-10-13 00:48:11,944 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 295, in error_router
+    return self.handle_error(e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 310, in handle_error
+    _handle_flask_propagate_exceptions_config(current_app, e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 489, in wrapper
+    resp = resource(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/views.py", line 110, in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 604, in dispatch_request
+    resp = meth(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flasgger/utils.py", line 305, in wrapper
+    return function(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 48, in post
+    check_user_exist(email=email, username=username)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 32, in check_user_exist
+    raise ValueError(105)
+
+2025-10-13 00:48:54,908 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 295, in error_router
+    return self.handle_error(e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 310, in handle_error
+    _handle_flask_propagate_exceptions_config(current_app, e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 489, in wrapper
+    resp = resource(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/views.py", line 110, in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 604, in dispatch_request
+    resp = meth(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flasgger/utils.py", line 305, in wrapper
+    return function(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 47, in post
+    ktktk
+
+2025-10-22 17:12:53,625 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 854, in dispatch_request
+    self.raise_routing_exception(req)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 463, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+
+2025-10-22 17:12:53,679 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 854, in dispatch_request
+    self.raise_routing_exception(req)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 463, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+
+2025-10-22 17:14:24,378 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 295, in error_router
+    return self.handle_error(e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 310, in handle_error
+    _handle_flask_propagate_exceptions_config(current_app, e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 489, in wrapper
+    resp = resource(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/views.py", line 110, in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 604, in dispatch_request
+    resp = meth(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flasgger/utils.py", line 305, in wrapper
+    return function(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 58, in post
+    username=data.get("username")
+
+2025-10-22 17:18:39,843 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 295, in error_router
+    return self.handle_error(e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 310, in handle_error
+    _handle_flask_propagate_exceptions_config(current_app, e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 489, in wrapper
+    resp = resource(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/views.py", line 110, in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 604, in dispatch_request
+    resp = meth(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flasgger/utils.py", line 305, in wrapper
+    return function(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 59, in post
+    username=data.get("username")
+
+2025-10-22 17:19:51,688 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 295, in error_router
+    return self.handle_error(e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 310, in handle_error
+    _handle_flask_propagate_exceptions_config(current_app, e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 489, in wrapper
+    resp = resource(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/views.py", line 110, in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 604, in dispatch_request
+    resp = meth(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flasgger/utils.py", line 305, in wrapper
+    return function(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 72, in post
+    raise ValueError(107)
+
+2025-10-22 17:40:05,835 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 295, in error_router
+    return self.handle_error(e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 310, in handle_error
+    _handle_flask_propagate_exceptions_config(current_app, e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 489, in wrapper
+    resp = resource(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/views.py", line 110, in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 604, in dispatch_request
+    resp = meth(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flasgger/utils.py", line 305, in wrapper
+    return function(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/helper.py", line 62, in decorated
+    return f(*args, user_id=user_id **kwargs)
+
+2025-10-22 17:41:08,580 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 295, in error_router
+    return self.handle_error(e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 310, in handle_error
+    _handle_flask_propagate_exceptions_config(current_app, e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 489, in wrapper
+    resp = resource(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/views.py", line 110, in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 604, in dispatch_request
+    resp = meth(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flasgger/utils.py", line 305, in wrapper
+    return function(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/helper.py", line 62, in decorated
+    return f(*args, user_id=user_id **kwargs)
+
+2025-10-22 17:43:36,243 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 295, in error_router
+    return self.handle_error(e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 310, in handle_error
+    _handle_flask_propagate_exceptions_config(current_app, e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 489, in wrapper
+    resp = resource(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/views.py", line 110, in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 604, in dispatch_request
+    resp = meth(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flasgger/utils.py", line 305, in wrapper
+    return function(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/helper.py", line 58, in decorated
+    return f(*args, user_id=user_id,**kwargs)
+
+2025-10-22 17:47:27,334 - api_logger - INFO -   File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 295, in error_router
+    return self.handle_error(e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 310, in handle_error
+    _handle_flask_propagate_exceptions_config(current_app, e)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 489, in wrapper
+    resp = resource(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask/views.py", line 110, in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flask_restful/__init__.py", line 604, in dispatch_request
+    resp = meth(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/venv/lib/python3.10/site-packages/flasgger/utils.py", line 305, in wrapper
+    return function(*args, **kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/helper.py", line 58, in decorated
+    return f(*args,**kwargs)
+
+  File "/home/shriram/Documents/database-chatbot-Release-1.25.0/api/Onboarding.py", line 87, in get
+    message=request.GET.get("message")
+
+2025-11-20 22:14:53,765 - api_logger - INFO -   File "/home/shriram/new_data/flask_boiler_plate/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/new_data/flask_boiler_plate/venv/lib/python3.10/site-packages/flask/app.py", line 854, in dispatch_request
+    self.raise_routing_exception(req)
+
+  File "/home/shriram/new_data/flask_boiler_plate/venv/lib/python3.10/site-packages/flask/app.py", line 463, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+
+  File "/home/shriram/new_data/flask_boiler_plate/venv/lib/python3.10/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+
+  File "/home/shriram/new_data/flask_boiler_plate/venv/lib/python3.10/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+
+2025-11-20 22:14:53,817 - api_logger - INFO -   File "/home/shriram/new_data/flask_boiler_plate/venv/lib/python3.10/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+
+  File "/home/shriram/new_data/flask_boiler_plate/venv/lib/python3.10/site-packages/flask/app.py", line 854, in dispatch_request
+    self.raise_routing_exception(req)
+
+  File "/home/shriram/new_data/flask_boiler_plate/venv/lib/python3.10/site-packages/flask/app.py", line 463, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+
+  File "/home/shriram/new_data/flask_boiler_plate/venv/lib/python3.10/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+
+  File "/home/shriram/new_data/flask_boiler_plate/venv/lib/python3.10/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+
