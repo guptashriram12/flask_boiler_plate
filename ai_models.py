@@ -1,16 +1,13 @@
 from google import genai
+from dotenv import load_dotenv
+load_dotenv()
 
-# client = genai.Client(api_key="AIzaSyDT9Zd50u2Bz4_SK9cdPdweRPIAS3QHb6g")
+import os
 
-# response = client.models.generate_content(
-#     model="gemini-2.5-flash", contents="Explain how AI works in a few words"
-# )
-# print(response.text)
-
-GEMINI_API_KEY = "AIzaSyDT9Zd50u2Bz4_SK9cdPdweRPIAS3QHb6g"
+API_KEY = os.environ.get('GEMINI_API_KEY')
 
 def llm_model(query, model_name = "gemini-2.5-flash"):
-    client = genai.Client(api_key = GEMINI_API_KEY)
+    client = genai.Client(api_key = API_KEY)
     response = client.models.generate_content(
     model= model_name, contents=query)
     return response.text
